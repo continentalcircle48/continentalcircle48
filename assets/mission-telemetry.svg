@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="100%" role="img" aria-label="Mission Telemetry Key Metrics">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060914" />
+      <stop offset="100%" stop-color="#090e20" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Dual Degree -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="286" height="160" rx="14" fill="url(#card-bg)" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.2" />
+    <path d="M 0 18 L 0 14 Q 0 0 14 0 L 18 0" fill="none" stroke="#22d3ee" stroke-width="2" />
+    <path d="M 268 160 L 272 160 Q 286 160 286 146 L 286 142" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.6" />
+    <circle cx="22" cy="24" r="3.5" fill="#22d3ee">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28" fill="#8b9bb7" font-size="10.5" font-weight="600" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" letter-spacing="1.4">ACAD // DUAL-DEGREE</text>
+    <text x="20" y="82" fill="#22d3ee" font-size="34" font-weight="800" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">9.07 <tspan fill="#64748b" font-size="22" font-weight="600">/</tspan> <tspan fill="#f59e0b">8.45</tspan></text>
+    <text x="20" y="112" fill="#eef2ff" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">DYPIT B.E. + IIT Madras B.S.</text>
+    <text x="20" y="135" fill="#b4c3dc" font-size="11.5" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace">AI &amp; Data Science • 10.0 Scale</text>
+  </g>
+
+  <!-- Card 2: ProcureAI -->
+  <g transform="translate(306, 2)">
+    <rect x="0" y="0" width="286" height="160" rx="14" fill="url(#card-bg)" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="1.2" />
+    <path d="M 0 18 L 0 14 Q 0 0 14 0 L 18 0" fill="none" stroke="#f59e0b" stroke-width="2" />
+    <path d="M 268 160 L 272 160 Q 286 160 286 146 L 286 142" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.6" />
+    <circle cx="22" cy="24" r="3.5" fill="#f59e0b">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.9s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28" fill="#8b9bb7" font-size="10.5" font-weight="600" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" letter-spacing="1.4">ORB-02 // PROCUREAI</text>
+    <text x="20" y="82" fill="#f59e0b" font-size="33" font-weight="800" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">96.9% <tspan fill="#64748b" font-size="20" font-weight="600">|</tspan> <tspan fill="#eef2ff">0.999</tspan></text>
+    <text x="20" y="112" fill="#eef2ff" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">BOQ Acc &amp; Qty/Rate Log-R²</text>
+    <text x="20" y="135" fill="#b4c3dc" font-size="11.5" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace">1,600 Projects • 19,201 Rows</text>
+  </g>
+
+  <!-- Card 3: CrediWise -->
+  <g transform="translate(610, 2)">
+    <rect x="0" y="0" width="286" height="160" rx="14" fill="url(#card-bg)" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.2" />
+    <path d="M 0 18 L 0 14 Q 0 0 14 0 L 18 0" fill="none" stroke="#34d399" stroke-width="2" />
+    <path d="M 268 160 L 272 160 Q 286 160 286 146 L 286 142" fill="none" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.6" />
+    <circle cx="22" cy="24" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28" fill="#8b9bb7" font-size="10.5" font-weight="600" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" letter-spacing="1.4">ORB-03 // CREDIWISE</text>
+    <text x="20" y="82" fill="#34d399" font-size="34" font-weight="800" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">92 / 92 <tspan fill="#b4c3dc" font-size="15" font-weight="600">PASS</tspan></text>
+    <text x="20" y="112" fill="#eef2ff" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">XGBoost PD + GenAI Suite</text>
+    <text x="20" y="135" fill="#b4c3dc" font-size="11.5" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace">39 Loans • 15 Lenders • 11 Banks</text>
+  </g>
+
+  <!-- Card 4: Hackathons -->
+  <g transform="translate(914, 2)">
+    <rect x="0" y="0" width="284" height="160" rx="14" fill="url(#card-bg)" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.2" />
+    <path d="M 0 18 L 0 14 Q 0 0 14 0 L 18 0" fill="none" stroke="#8b5cf6" stroke-width="2" />
+    <path d="M 266 160 L 270 160 Q 284 160 284 146 L 284 142" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6" />
+    <circle cx="22" cy="24" r="3.5" fill="#8b5cf6">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28" fill="#8b9bb7" font-size="10.5" font-weight="600" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" letter-spacing="1.4">MEDALS // COMMENDATIONS</text>
+    <text x="20" y="82" fill="#c4b5fd" font-size="33" font-weight="800" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">1st <tspan fill="#64748b" font-size="22">&amp;</tspan> <tspan fill="#22d3ee">Top 5</tspan></text>
+    <text x="20" y="112" fill="#eef2ff" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">vConstruct &amp; IIT-B Kaggle</text>
+    <text x="20" y="135" fill="#b4c3dc" font-size="11.5" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace">1st/50+ • Top 5/80+ (81.4%)</text>
+  </g>
+</svg>

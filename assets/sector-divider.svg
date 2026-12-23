@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="div-line-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.85" />
+      <stop offset="30%" stop-color="#f59e0b" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="572" y2="12" stroke="url(#div-line-l)" stroke-width="1.2" />
+  <line x1="628" y1="12" x2="1180" y2="12" stroke="url(#div-line-r)" stroke-width="1.2" />
+  <circle cx="600" cy="12" r="8" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="600" cy="12" r="3" fill="#22d3ee">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="582" cy="12" r="1.5" fill="#8b5cf6" opacity="0.8" />
+  <circle cx="618" cy="12" r="1.5" fill="#f59e0b" opacity="0.8" />
+</svg>
